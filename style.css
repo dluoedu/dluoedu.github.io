@@ -19,8 +19,8 @@
 
   --award: #b42318;
 
-  --serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
-  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: Lato, "Helvetica Neue", Helvetica, Arial, sans-serif;   /* headings: same font as the original site */
+  --sans: Lato, "Helvetica Neue", Helvetica, Arial, sans-serif;    /* body: same font as the original site */
   --maxw: 880px;
   --nav-h: 56px;
 }

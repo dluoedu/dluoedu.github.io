@@ -8,6 +8,7 @@
   --text: #1c2026;
   --muted: #5a6370;
   --faint: #8b939e;
+  --past: #6e7681;      /* past grants */
   --line: #e7e9ec;
   --accent: #1f5fa8;
 
@@ -31,6 +32,7 @@
     --text: #e4e7eb;
     --muted: #a3abb6;
     --faint: #7a838f;
+    --past: #858e9a;
     --line: #242a31;
     --accent: #7fb0ec;
 
@@ -356,6 +358,10 @@ button {
 .years { margin-left: auto; color: var(--faint); font-size: .88rem; font-variant-numeric: tabular-nums; }
 
 .fund-title { color: var(--muted); font-size: .94rem; font-style: italic; }
+
+/* past grants in gray, links included */
+.fund .past, .fund .past .fund-role, .fund .past .fund-title, .fund .past a { color: var(--past); }
+.fund .past a:hover { color: var(--accent); }
 
 /* ---------- teaching / service / awards ---------- */
 

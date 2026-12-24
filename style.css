@@ -358,6 +358,7 @@ a.pub-title:hover { color: var(--accent); }
 .years { margin-left: auto; color: var(--faint); font-size: .88rem; font-variant-numeric: tabular-nums; }
 
 .fund-title { color: var(--muted); font-size: .94rem; font-style: italic; }
+.fund-copi { color: var(--muted); font-size: .9rem; }
 
 /* past grants in gray, links included */
 .fund .past, .fund .past .fund-role, .fund .past .fund-title, .fund .past a { color: var(--past); }
